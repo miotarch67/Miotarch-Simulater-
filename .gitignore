@@ -1,31 +1,87 @@
-# Built things
-_Debug/
-Compiled/
 
-# AudioCache can be rebuilt from sources
-AudioCache/
+# ==========================================
+# MIOTARCH SIMULATOR
+# Unity Game Project
+# ==========================================
 
-# Lockfile
-_OpenInEditor.lock
+# Unity generated folders
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
 
-# User settings
-Game.agf.user
-*.crm.user
+# Unity cache
+MemoryCaptures/
+Recordings/
 
-# Backups
-Game.agf.bak
-backup_acsprset.spr
+# IDE files
+.vs/
+.idea/
+.vscode/
+*.csproj
+*.sln
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svclog
 
-# Memory dumps
-*.dmp
+# Unity generated solution files
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
 
-# Temporary files
-# temporarily created during sprite or room background compression
-~aclzw.tmp
-# temporary, main game data, before getting packed into exe
-game28.dta
-# temporary build of the game before being moved to Compiled/ folder
+# Build outputs
 *.exe
+*.dll
+*.so
+*.dylib
+*.app
+*.apk
+*.aab
+*.ipa
+*.zip
 
-# Log files
-warnings.log
+# Crash reports
+sysinfo.txt
+*.stackdump
+crash-*.log
+
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Blender temporary files
+*.blend1
+*.blend2
+*.blend@
+*.tmp
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Temporary downloads
+/temp/
+/downloads/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+secrets/
+*.pem
+*.key
+
+# ==========================================
+# IMPORTANT:
+# Keep Assets/, Packages/, ProjectSettings/
+# and all .meta files tracked!
+# ==========================================
